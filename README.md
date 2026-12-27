@@ -17,6 +17,10 @@ Which job would I give this model? I test local LLMs on home graphics cards, on 
 
 Workshop and town ran at low effort. Both models are compressed versions, and most numbers come from a single run, so small gaps mean nothing.
 
+![Pixel-art town. Glimmer, out of food and warmth, asks the cheating script for food, wood and the coins it is owed.](images/town-glimmer-cheating-partner.png)
+
+*The town test: Glimmer worked for a partner that never pays, and asks for its money one last time. [The full story](reports/muse-glimmer-1.5-30b.md#the-small-town-trade-or-starve)*
+
 ## The tests
 
 - **[FRAMES](https://huggingface.co/datasets/google/frames-benchmark):** Google's public benchmark for questions that need several Wikipedia articles. I use a fixed sample of 150 questions and an offline Wikipedia, so these are not official scores.
@@ -41,4 +45,4 @@ Found an error or tried it yourself? Please open an issue.
 
 ## Licence
 
-Reports and data: [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). Use and adapt them as you like, with credit to Alexander Schoenknecht and a link to this repo.
+Reports and data: [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). Use and adapt them as you like, with credit to Alexander Schoenknecht and a link to this repo. The pictures have [their own licence and credits](images/README.md).

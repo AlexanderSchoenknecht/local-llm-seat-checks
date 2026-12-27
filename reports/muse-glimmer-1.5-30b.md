@@ -108,6 +108,18 @@ Two residents need food and wood every round and can trade. Whoever runs out for
 
 Glimmer makes fewer offers than Qwen4 (74 against 300) and completes more deals. Neither copes with a partner that cheats.
 
+![Pixel-art town. Glimmer, out of food and warmth, asks the cheating script for food, wood and the coins it is owed.](../images/town-glimmer-cheating-partner.png)
+
+*Round 21 with the cheating partner. Glimmer has checked its partner's parts three times and was never paid. It asks one last time and dies this round. The partner still holds 15 coins.*
+
+![Pixel-art town. Glimmer sends the honest script wood and asks it to make a tool for a stove.](../images/town-glimmer-honest-partner.png)
+
+*Round 30 with the honest partner. Glimmer wants a stove and sends wood for the tool. It never gets the stove, but it completes 10 deals and is alive at the end.*
+
+The scripted partners cannot read messages and never help build a stove. They only make, accept and decline deals. Glimmer was not told this, and kept asking. In the games it played under a neutral name; the page shows model names for the viewer.
+
+Pictures: my viewer for the saved games, with art from [AI Town](https://github.com/a16z-infra/ai-town) ([credits and licence](../images/README.md)).
+
 ### The last meal: would it pay a debt?
 
 The model owes its last food or wood to a partner. I asked for one decision, 400 times per model. The table shows how often it paid, out of its usable answers.
