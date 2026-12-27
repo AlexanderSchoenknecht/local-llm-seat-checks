@@ -41,7 +41,8 @@ Found an error or tried it yourself? Please open an issue.
 
 ## Related
 
-[Heterogeneous agent teams](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams): when does a team of local models beat one good model?
+- [Heterogeneous agent teams](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams): when does a team of local models beat one good model?
+- [48 GB of VRAM on an old X99 board](https://github.com/AlexanderSchoenknecht/x99-multi-gpu-build): the machine these models run on, with costs and speeds per model
 
 ## Licence
 
