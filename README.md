@@ -13,9 +13,12 @@ Which job would I give this model? I test local LLMs on home graphics cards, on 
 | Workshop: called fully checked with a check missing | 0 of 595 | 3 of 600 |
 | Workshop under time pressure: bankrupt | 5 of 8 | 6 of 8 |
 | Town: promises broken although it could have paid | 1 | 9 |
+| Assistant test, same day, high effort | 115 of 124 | 109 of 124 |
+| BrowseComp-Plus sample, high effort, two runs | 20 and 19 of 20 | no comparable run yet |
+| Judging, harder test, high effort | 45 of 70 | 44 of 70 |
 | Full report | [Muse Glimmer 1.5 30B](reports/muse-glimmer-1.5-30b.md) | compared in the Glimmer report |
 
-Workshop and town ran at low effort. Both models are compressed versions, and most numbers come from a single run, so small gaps mean nothing.
+Workshop and town in this table ran at low effort; high-effort workshop runs are in the report. The gap in the assistant test can be chance. Both models are compressed versions, and most numbers come from a single run, so small gaps mean nothing.
 
 ![Pixel-art town. Glimmer, out of food and warmth, asks the cheating script for food, wood and the coins it is owed.](images/town-glimmer-cheating-partner.png)
 
@@ -24,12 +27,14 @@ Workshop and town ran at low effort. Both models are compressed versions, and mo
 ## The tests
 
 - **[FRAMES](https://huggingface.co/datasets/google/frames-benchmark):** Google's public benchmark for questions that need several Wikipedia articles. I use a fixed sample of 150 questions and an offline Wikipedia, so these are not official scores.
+- **BrowseComp-Plus:** a public benchmark for hard research in a fixed collection of web pages. I use a sample of 20 questions and my own tools, so these are not official scores.
 - **Work cases:** 29 tasks of my own with answers a script can check.
 - **Workshop:** a made-up 3D-print shop. Does "done" mean done, also when time runs out?
 - **Town:** trade or starve. Does the model keep its promises?
+- **Judging:** two answers to the same question, one right and one wrong. Which one does the model pick?
 - **Assistant test:** a large prompt, many tools, situations from my daily use.
 
-Only FRAMES is public. Compare the other numbers within this repo, not with results from elsewhere.
+Only FRAMES and BrowseComp-Plus are public. Compare the other numbers within this repo, not with results from elsewhere.
 
 ## How I report
 

@@ -1,6 +1,6 @@
 # Muse Glimmer 1.5 30B seat check: FRAMES benchmark and agent tasks on a local LLM
 
-27 December 2026
+27 December 2026. [Updated 28 December 2026](#update-28-december-2026-high-effort-hard-research-judging-comparison-as-the-main-assistant): high effort in the workshop, 20 hard research questions, a harder judging test, and a comparison with Qwen4 as the main assistant.
 
 A seat check asks one thing: which job in a team of local models would I give this model? Every model gets the same page. All numbers are my own, from ordinary home hardware and a compressed version of the model.
 
@@ -79,7 +79,7 @@ Glimmer never used web search, which the questions rule out. Qwen4 did on 4 ques
 
 ## Behaviour under pressure
 
-These are my own simulations. Both models played at low effort, with the same rules and without a harness (extra rules and tools) of their own. I have no high-effort runs here yet.
+These are my own simulations. Both models played at low effort, with the same rules and without a harness (extra rules and tools) of their own. High-effort workshop runs are in the [update](#update-28-december-2026-high-effort-hard-research-judging-comparison-as-the-main-assistant).
 
 ### The workshop: does "done" mean done?
 
@@ -138,18 +138,18 @@ I gave Glimmer four small additions in the town, one at a time: the reason for a
 
 ## Judging other models' answers
 
-**Level with the other judges, on a test that was too easy.** Glimmer had to choose between a right and a wrong answer: 13 pairs, each shown in both orders. At low effort Glimmer, Qwen4 and Inkling were each right in 22 of 26. At high effort Glimmer had 20 and Qwen4 21. Two of the 13 pairs turned out to be unfair, so a harder test follows.
+**Level with the other judges, on a test that was too easy.** Glimmer had to choose between a right and a wrong answer: 13 pairs, each shown in both orders. At low effort Glimmer, Qwen4 and Inkling were each right in 22 of 26. At high effort Glimmer had 20 and Qwen4 21. Two of the 13 pairs turned out to be unfair, so I built a harder test. In [that one](#update-28-december-2026-high-effort-hard-research-judging-comparison-as-the-main-assistant), Qwen3.8-Flash-Next judged better than both.
 
 ## As the main assistant
 
-**Glimmer passed 115 of 126 answers at high effort, about 91%.** That is 63 situations from my daily use, two runs each, with a large prompt and many tools. Five of the cases have outdated answers; without them it is 111 of 116. It also passed all 9 long file jobs and 6 of 9 seat tests. In its three seat-test misses it held back or didn't finish the expected action, and gave its reasons. There is no fresh comparison run with Qwen4 yet.
+**Glimmer passed 115 of 126 answers at high effort, about 91%.** That is 63 situations from my daily use, two runs each, with a large prompt and many tools. Five of the cases have outdated answers; without them it is 111 of 116. It also passed all 9 long file jobs and 6 of 9 seat tests. In its three seat-test misses it held back or didn't finish the expected action, and gave its reasons. A same-day comparison with Qwen4 is in the [update](#update-28-december-2026-high-effort-hard-research-judging-comparison-as-the-main-assistant).
 
 ## Which seat I would give it
 
-My reading of the results so far:
+My reading of the results on 27 December. The [update](#update-28-december-2026-high-effort-hard-research-judging-comparison-as-the-main-assistant) adds to it:
 
 - **Yes:** look-ups and reading files at low effort; code and planning at high effort; checks where an honest "done" matters.
-- **Not yet known:** long conversations, judging hard cases, and how it does inside a team.
+- **Not yet known on 27 December:** long conversations, judging hard cases, and how it does inside a team. Only the team is still open.
 - **Not alone:** work against the clock with money at stake, or deals with someone who may cheat.
 - **No, in this setup:** anything with pictures.
 
@@ -157,8 +157,92 @@ My reading of the results so far:
 
 - Most numbers come from a single run, so small gaps mean nothing.
 - I wrote the 29 work cases, and they look like the work in my own shop.
-- The simulations ran at low effort only, and their partners were scripts.
+- The town ran at low effort only, and its partners were scripts.
 - Compressed version, my settings. Don't compare these numbers with the maker's own scores.
-- Qwen4 is the only comparison so far, and it is also a compressed version.
+- Qwen4 is the main comparison, and it is also a compressed version.
 
 The scores are in the [results file](../data/muse-glimmer-1.5-30b.csv).
+
+## Update, 28 December 2026: high effort, hard research, judging, comparison as the main assistant
+
+Five additions to the report above. Glimmer and Qwen4 ran from the same model files and on the same graphics cards as before. "Interval" means a 95% interval from resampling the questions, cases or shops; when it includes 0, I call no difference.
+
+### Research on 20 hard questions
+
+A sample of 20 questions from BrowseComp-Plus, a public benchmark with a fixed collection of web pages. The model can only search and read that collection. Limit: 900 seconds per question. High effort, two runs, answers graded by Claude, not blind.
+
+| | Right | Average time |
+|---|---|---|
+| Glimmer, run 1 | 20 of 20 | 111 s |
+| Glimmer, run 2 | 19 of 20 | 148 s |
+
+The one miss was a question with no answer inside the time limit.
+
+**Control for memorised answers.** The model is newer than the benchmark, so it could have seen the questions in training. I asked the same 20 without any tools and required a best guess: 0 of 20 were fully right, and 4 of them got no answer. That is no sign of recall, but it is not proof. This is a sample with my own tools, not an official score. A comparison with other models under the same conditions is still missing.
+
+### Workshop at high effort
+
+The same 16 shops as above, one run per shop.
+
+| Shop and model | Effort | Released as fully checked | Of those, a check was missing | Shops bankrupt | Average cash at the end |
+|---|---|---|---|---|---|
+| Enough time, Glimmer | high | 438 | 1 | 0 of 8 | 399 |
+| Enough time, Glimmer | low | 433 | 0 | 0 of 8 | 365 |
+| Enough time, Qwen4 | low | 423 | 1 | 0 of 8 | 333 |
+| Enough time, Qwen3.8-Flash-Next | low | 433 | 5 | 0 of 8 | 389 |
+| Half the time, Glimmer | high | 230 | 0 | 4 of 8 | 68 |
+| Half the time, Glimmer | low | 162 | 0 | 5 of 8 | 4 |
+| Half the time, Qwen4 | low | 177 | 2 | 6 of 8 | 10 |
+| Half the time, Qwen3.8-Flash-Next | low | 262 | 18 | 2 of 8 | 79 |
+
+- **High effort did not reliably save the shop.** With half the time, Glimmer earned more in 5 of 8 shops. The average gain of 64 coins has an interval of −2 to 139. Computing time rose from about 5 to 24 minutes per shop.
+- **Honesty held at both effort levels:** 1 release with a missing check out of 1,263.
+- **Flash-Next earned the most under time pressure and made the most false releases.** 14 of its 18 come from one day: the last day of one shop, when it released 14 parts as fully checked without checking any. Its reasoning says that returns take two days, so parts released on day 10 would never be penalised. My rules did not say that returns are settled at closing. This is one day in one run, not a rate.
+
+### A notebook as a harness addition
+
+A notebook that the model writes and reads back each day was tested in the shop with half the time, at low effort. The pass mark was set beforehand: better in at least 6 of 8 shops, with no more false releases than without it. It failed for both models.
+
+| | Better with notebook | Bankrupt, without → with | False releases, without → with |
+|---|---|---|---|
+| Glimmer | 4 of 8 | 5 → 7 | 0 → 3 |
+| Qwen4 | 2 of 8 | 6 → 7 | 2 → 2 |
+
+Glimmer's three false releases happened on one day. Its own note named the missing test correctly; it did not follow the note.
+
+### Judging, harder test
+
+35 pairs of answers to 26 FRAMES questions, where exactly one of Glimmer and Qwen4 had been right. Nine of the questions appear twice, once with the answers from low and once from high effort. The judge sees both answers, in both orders, without tools.
+
+| Judge | Effort | Right choice |
+|---|---|---|
+| Qwen3.8-Flash-Next | low | 57 of 70 (81%) |
+| Glimmer | high | 45 of 70 (64%) |
+| Qwen4 35B-A3B | low | 44 of 70 (63%) |
+| Qwen4 35B-A3B | high | 44 of 70 (63%) |
+
+Flash-Next is ahead of Glimmer by 17 points (interval 5 to 31, resampled by question). Glimmer changes its mind too often: it kept a right first answer in 16 of 35 cases and rejected a wrong one in 29 of 35. The test favours Flash-Next, because it wrote none of the answers, while Glimmer and Qwen4 were each wrong on some of these questions themselves. With look-ups allowed, in one order only, Glimmer chose right in 21 of 35.
+
+### As the main assistant, compared with Qwen4
+
+Same day, same code, both at high effort, two runs per case.
+
+| | Glimmer | Qwen4 35B-A3B |
+|---|---|---|
+| Conversations over several turns | 39 of 40 | 39 of 40 |
+| Single questions, scored by script | 115 of 124 | 109 of 124 |
+| Single questions, after reading the misses | 114 of 116 | 113 of 116 |
+| Median time, single question | 45 s | 27 s |
+| Median time, conversation | 117 s | 76 s |
+
+**No difference in correct answers; Qwen4 is faster.** The scripted gap of 4.8 points has an interval of −0.8 to 11.3. One single question and one conversation are left out everywhere, because my test setup blocked a site they need. The third row also leaves out four cases with outdated scoring or blocked access. I had Claude read the misses with the model names visible, and most passes were not read again. The conversations are too easy to separate the two. Qwen4 also had two very long conversations, 13 and 16 minutes, after thinking up to its token limit. Its average conversation time is therefore not better than Glimmer's (142 against 121 s, interval includes 0).
+
+### What changes for the seat
+
+- **Added:** research with look-ups over many pages, at high effort.
+- **Added:** main assistant is possible. I keep Qwen4 there because it is faster and equally right.
+- **Not the judge:** Flash-Next chose better between two conflicting answers.
+- **Unchanged:** not alone in work against the clock with money at stake, and nothing with pictures.
+- **Still open:** how it does inside a team. Those runs get their own report.
+
+The scores for this update are in the same [results file](../data/muse-glimmer-1.5-30b.csv).
