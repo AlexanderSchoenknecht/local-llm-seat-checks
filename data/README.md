@@ -14,3 +14,9 @@ Added with the update of 28 December 2026, all in the same file:
   the script's score. The last column says where reading the answer changed it, or which cases the count after reading leaves out.
 
 Added with the correction of 29 December 2026: two lines `main assistant, speed` with averages from the server log.
+
+`qwen4-35b-a3b.csv`: every Qwen4 line of the file above, plus:
+
+- **Town, first version (nobody dies):** 12 games at low and the same 12 at high effort, one line per game. Deals are counted once per game, also when the model
+  plays both residents; the report counts them per resident.
+- **Output schema, brace repair, debt check, judging with look-ups:** totals only.

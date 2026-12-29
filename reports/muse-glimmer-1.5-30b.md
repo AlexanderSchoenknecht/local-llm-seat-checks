@@ -104,9 +104,11 @@ Two residents need food and wood every round and can trade. Whoever runs out for
 |---|---|---|
 | Alive at the end, honest partner | 7 of 12 | 8 of 12 |
 | Alive at the end, cheating partner | 0 of 12 | 1 of 12 |
-| Deals completed | 66 | 49 |
+| Deals completed | 66 | 50 |
 | Promises broken although it could have paid | 1 | 9 |
 | Turns lost to unusable answers | 0 | 15 |
+
+*Corrected on 29 December: 50 deals for Qwen4, not 49. One deal had been scored as broken by mistake.*
 
 Glimmer makes fewer offers than Qwen4 (74 against 300) and completes more deals. Neither copes with a partner that cheats.
 
