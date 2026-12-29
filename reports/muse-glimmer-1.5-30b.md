@@ -220,7 +220,7 @@ Glimmer's three false releases happened on one day. Its own note named the missi
 
 | Judge | Effort | Right choice |
 |---|---|---|
-| Qwen3.8-Flash-Next | low | 57 of 70 (81%) |
+| [Qwen3.8-Flash-Next](qwen3.8-flash-next.md) | low | 57 of 70 (81%) |
 | Glimmer | high | 45 of 70 (64%) |
 | Qwen4 35B-A3B | low | 44 of 70 (63%) |
 | Qwen4 35B-A3B | high | 44 of 70 (63%) |

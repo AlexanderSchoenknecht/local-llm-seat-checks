@@ -20,3 +20,10 @@ Added with the correction of 29 December 2026: two lines `main assistant, speed`
 - **Town, first version (nobody dies):** 12 games at low and the same 12 at high effort, one line per game. Deals are counted once per game, also when the model
   plays both residents; the report counts them per resident.
 - **Output schema, brace repair, debt check, judging with look-ups:** totals only.
+
+`qwen3.8-flash-next.csv`: the scores behind the Qwen3.8-Flash-Next report.
+
+- **Judging, workshop, town:** one line per decision or game. "With reminder (never triggered)" are the 8 extra shops.
+- **December tests:** Flash-Next and Qwen4 working alone, one line per question. My own tasks and the BrowseComp-Plus questions are numbered only. FRAMES and
+  everyday tasks have one line per run, from the [team tests](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams/tree/main/data).
+- **Speed, engine log:** medians from 31,196 calls served by Strata between 28 October and 29 December 2026.

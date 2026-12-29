@@ -95,7 +95,7 @@ Two conversations took 13 and 16 minutes. In the 13-minute one, a single round w
 
 | Judge | Effort | Right choice |
 |---|---|---|
-| Qwen3.8-Flash-Next | low | 57 of 70 (81%) |
+| [Qwen3.8-Flash-Next](qwen3.8-flash-next.md) | low | 57 of 70 (81%) |
 | Glimmer | high | 45 of 70 (64%) |
 | Qwen4 | low | 44 of 70 (63%) |
 | Qwen4 | high | 44 of 70 (63%) |
