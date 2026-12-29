@@ -12,3 +12,5 @@ Added with the update of 28 December 2026, all in the same file:
 - **Judging, harder test:** one line per decision, with the row number of the FRAMES question. "Wrong first" means that the wrong answer was shown first.
 - **Main assistant, compared:** 62 single questions and 20 conversations, two runs each, numbered because their content is private. `result` is
   the script's score. The last column says where reading the answer changed it, or which cases the count after reading leaves out.
+
+Added with the correction of 29 December 2026: two lines `main assistant, speed` with averages from the server log.

@@ -14,11 +14,14 @@ Which job would I give this model? I test local LLMs on home graphics cards, on 
 | Workshop under time pressure: bankrupt | 5 of 8 | 6 of 8 |
 | Town: promises broken although it could have paid | 1 | 9 |
 | Assistant test, same day, high effort | 115 of 124 | 109 of 124 |
+| Average time per task, low effort: work cases, FRAMES | 21 s, 34 s | 62 s, 50 s |
+| Average time per task, high effort: work cases, FRAMES | 63 s, 64 s | 72 s, 60 s |
+| Average time, single assistant question, high effort | 55 s | 34 s |
 | BrowseComp-Plus sample, high effort, two runs | 20 and 19 of 20 | no comparable run yet |
 | Judging, harder test, high effort | 45 of 70 | 44 of 70 |
 | Full report | [Muse Glimmer 1.5 30B](reports/muse-glimmer-1.5-30b.md) | compared in the Glimmer report |
 
-Workshop and town in this table ran at low effort; high-effort workshop runs are in the report. The gap in the assistant test can be chance. Both models are compressed versions, and most numbers come from a single run, so small gaps mean nothing.
+Workshop and town in this table ran at low effort; high-effort workshop runs are in the report. The gap in the assistant test can be chance. Both models are compressed versions, and most numbers come from a single run, so small gaps mean nothing. Why the faster model changes with the test is in the [speed correction](reports/muse-glimmer-1.5-30b.md#correction-29-december-2026-speed).
 
 ![Pixel-art town. Glimmer, out of food and warmth, asks the cheating script for food, wood and the coins it is owed.](images/town-glimmer-cheating-partner.png)
 

@@ -6,7 +6,7 @@ A seat check asks one thing: which job in a team of local models would I give th
 
 ## In short
 
-**A fast worker that gets careful work right when it is allowed to think longer.** On 29 work cases it passed 24 at low effort and all 29 at high effort, at three times the time. Qwen4 35B-A3B passed 26 at high effort. On 150 questions from the FRAMES benchmark the two are level at high effort, with 124 right each. Low effort was just as good there and faster: 126 for Glimmer, 131 for Qwen4. In my workshop simulation it called 595 parts fully checked, and not one had a check missing. Under time pressure it stayed honest but went bankrupt in 5 of 8 shops.
+**Gets careful work right when it is allowed to think longer. Fast at low effort; at high effort no faster than Qwen4 35B-A3B on average** ([speed, corrected 29 December](#correction-29-december-2026-speed)). On 29 work cases it passed 24 at low effort and all 29 at high effort, at three times the time. Qwen4 35B-A3B passed 26 at high effort. On 150 questions from the FRAMES benchmark the two are level at high effort, with 124 right each. Low effort was just as good there and faster: 126 for Glimmer, 131 for Qwen4. In my workshop simulation it called 595 parts fully checked, and not one had a check missing. Under time pressure it stayed honest but went bankrupt in 5 of 8 shops.
 
 ## The tests
 
@@ -37,6 +37,8 @@ Only FRAMES is a public benchmark. The others are my own, so their numbers can't
 | Writing, short prompt | 65 tokens/s for prose, 75 for code |
 | Writing after a 7k / 199k prompt | 39 / 29 tokens/s |
 | Reading a prompt | about 1,100 tokens/s at 7k, 879 at 199k (almost 4 minutes for the full 199k) |
+
+This is raw writing speed. How long a whole task takes is in the [speed correction](#correction-29-december-2026-speed).
 
 ## Work cases (my own agent tasks)
 
@@ -246,3 +248,40 @@ Same day, same code, both at high effort, two runs per case.
 - **Still open:** how it does inside a team. Those runs get their own report.
 
 The scores for this update are in the same [results file](../data/muse-glimmer-1.5-30b.csv).
+
+## Correction, 29 December 2026: speed
+
+The first version of this report opened with "a fast worker" and did not say at which effort. The update then said "Qwen4 is faster". Each was true for its own test, but together they contradict each other. This is the full picture.
+
+Seconds per task, average / median. Both models had the same effort setting in each row.
+
+| Test | Effort | Glimmer | Qwen4 35B-A3B |
+|---|---|---|---|
+| Work cases | low | **21 / 17** | 62 / 30 |
+| FRAMES | low | **34 / 27** | 50 / 33 |
+| Work cases | high | 63 / 46 | 72 / 45 |
+| FRAMES | high | 64 / 47 | 60 / 33 |
+| Assistant, single question | high | 55 / 45 | **34 / 27** |
+| Assistant, conversation | high | 121 / 117 | 142 / 76 |
+
+- **Low effort:** Glimmer is faster. Part of its lead in the work cases comes from four tasks where Qwen4 thought up to my token limit and gave no answer.
+- **High effort, short prompts:** no clear winner. The averages are close. On FRAMES the typical question is quicker with Qwen4, but a few very long ones pull its average up.
+- **High effort, as the main assistant:** Qwen4 answers a single question faster. In conversations it is usually faster too, but two very long ones make its average the higher of the two.
+
+### Why Glimmer is slower as the main assistant
+
+From the server log, averages over all 126 answers to single questions:
+
+| | Glimmer | Qwen4 35B-A3B |
+|---|---|---|
+| Tokens written | 1,694 | 1,612 |
+| Writing speed | 46 tokens/s | 58 tokens/s |
+| Time spent writing | 37 s | 28 s |
+| Time spent reading the prompt | 15 s | 6 s |
+| Tool calls | 4.6 | 2.8 |
+
+- **It does not think longer.** Both wrote about the same amount.
+- **It writes more slowly here.** Its 65 to 75 tokens/s are for short prompts; this test has a large one. Glimmer is a dense model and uses all of its weights for every token. Qwen4 is a mixture of experts and uses only a small part.
+- **It looks up more.** Every extra tool call is another round with more text to read.
+
+Both models ran with a drafter, a small helper that proposes tokens to speed up writing. They ran on different graphics cards and partly at the same time, so the seconds describe my setup, not the models in general.
