@@ -1,4 +1,4 @@
-# Seat check: Qwen4 35B-A3B
+# Qwen4 35B-A3B seat check: FRAMES benchmark and agent tasks on a local LLM
 
 *29 December 2026. Compared with [Muse Glimmer 1.5 30B](muse-glimmer-1.5-30b.md), tested the same way.*
 
