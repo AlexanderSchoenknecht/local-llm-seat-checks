@@ -182,7 +182,7 @@ A sample of 20 questions from BrowseComp-Plus, a public benchmark with a fixed c
 
 The one miss was a question with no answer inside the time limit.
 
-**Control for memorised answers.** The model is newer than the benchmark, so it could have seen the questions in training. I asked the same 20 without any tools and required a best guess: 0 of 20 were fully right, and 4 of them got no answer. That is no sign of recall, but it is not proof. This is a sample with my own tools, not an official score. A comparison with other models under the same conditions is still missing.
+**Control for memorised answers.** The model is newer than the benchmark, so it could have seen the questions in training. I asked the same 20 without any tools and required a best guess: 0 of 20 were fully right, and 4 of them got no answer. That is no sign of recall, but it is not proof. This is a sample with my own tools, not an official score. Qwen4 got 15 of 20 under the same conditions, see [its report](qwen4-35b-a3b.md#update-30-december-2026-research-on-20-hard-questions).
 
 ### Workshop at high effort
 
@@ -247,7 +247,7 @@ Same day, same code, both at high effort, two runs per case.
 - **Added:** main assistant is possible. I keep Qwen4 there because it is faster and equally right.
 - **Not the judge:** Flash-Next chose better between two conflicting answers.
 - **Unchanged:** not alone in work against the clock with money at stake, and nothing with pictures.
-- **Still open:** how it does inside a team. Those runs get their own report.
+- **Inside a team:** the [first team runs](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams/blob/main/posts/01-agent-team-vs-single-local-model.md#update-30-december-2026-muse-glimmer-in-place-of-inkling) are out. On hard research, the pair with Qwen4 did not beat Glimmer alone.
 
 The scores for this update are in the same [results file](../data/muse-glimmer-1.5-30b.csv).
 

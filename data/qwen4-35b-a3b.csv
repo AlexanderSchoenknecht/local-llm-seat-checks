@@ -747,3 +747,23 @@ brace repair,Qwen4 35B-A3B,low,172 unusable first replies,166 made readable,,2 m
 "debt check, recorded moments",Qwen4 35B-A3B,low,"the same 121, neutral check again",17 then paid,,
 "debt check, whole games",Qwen4 35B-A3B,low,"without, 11 games that count",9 of 46 broken although able,,
 "debt check, whole games",Qwen4 35B-A3B,low,"with, 10 games that count",2 of 46 broken although able,,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 1,right,391,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 2,no answer,900,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 3,no answer,900,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 4,right,108,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 5,right,144,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 6,right,236,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 7,right,169,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 8,no answer,900,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 9,right,75,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 10,right,35,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 11,right,59,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 12,right,52,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 13,right,76,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 14,no answer,900,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 15,right,41,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 16,no answer,900,
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 17,right,136,graded by Claude
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 18,right,67,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 19,right,41,exact match
+BrowseComp-Plus sample,Qwen4 35B-A3B,high,question 20,right,42,exact match

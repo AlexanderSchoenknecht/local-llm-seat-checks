@@ -10,6 +10,7 @@ A seat check asks one thing: which job in a team of local models would I give th
 
 - **Assistant and look-ups:** as many right answers as Glimmer, and usually sooner. 109 of 124 against 115 of 124 as the main assistant (the gap can be chance), 124 of 150 each on FRAMES at high effort.
 - **Exact work:** 26 of 29 work cases at high effort, Glimmer 29.
+- **Hard research:** 15 of 20, Glimmer 20 and 19. The five misses were questions without an answer after 15 minutes.
 - **Format:** without a harness, about one reply in seven is unusable, nearly always broken JSON. A fixed output schema removed the fault in my test.
 - **Promises:** in the town it broke 9 of 76 promises that it could have kept, Glimmer 1 of 88.
 
@@ -146,6 +147,25 @@ The Glimmer report first said 49 deals for Qwen4. One deal had been scored as br
 - **Shortage was halved,** lower in 10 of 12 matched games. I worked out the certainty of this only after seeing the data, so it is an observation, not a tested result.
 - **It is not forgetting.** In the [first town study](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams/blob/main/posts/04-no-harness-behaviour-local-llm-team-seats.md) the open debt was in its prompt in every decision where it failed to pay.
 
+## Update, 30 December 2026: research on 20 hard questions
+
+A sample of 20 questions from BrowseComp-Plus, a public benchmark with a fixed collection of web pages. The model can only search and read that collection. Limit: 900 seconds per question, high effort. Same questions, tools and limits as in the [Glimmer report](muse-glimmer-1.5-30b.md#research-on-20-hard-questions).
+
+| | Right | No answer in time | Average / median time |
+|---|---|---|---|
+| Qwen4 | 15 of 20 | 5 | 309 / 122 s |
+| Glimmer, run 1 | 20 of 20 | 0 | 111 / 60 s |
+| Glimmer, run 2 | 19 of 20 | 1 | 148 / 73 s |
+
+- **Every miss was a question without an answer after 15 minutes.** None was a wrong answer.
+- **When it did answer, it took about as long as Glimmer:** 111 seconds on average, Glimmer 111 and 108.
+- **The result matches my December runs** of the same questions: 14, 12 and 15 of 20.
+- **Glimmer is ahead by 22.5 points,** with an interval of 2.5 to 45. I calculated the interval after seeing the results. It resamples the questions.
+
+**For the seat:** hard research goes to Glimmer. Qwen4 fits look-ups that end quickly, with a time limit after which another model takes over. I have not tested that handover.
+
+Answers without an exact match were graded by Claude. This is a sample with my own tools, not an official score. I have not run Qwen4 on these questions without tools, so I can't say whether it knew any answers from training.
+
 ## What a harness can repair
 
 | Weakness | What I tried | Result |
@@ -163,8 +183,7 @@ The Glimmer report first said 49 deals for Qwen4. One deal had been scored as br
 - **Yes:** main assistant, short look-ups, first drafts, work where a quick answer that can be checked is worth more than a perfect one.
 - **With high effort:** code, planning and negotiation.
 - **Only with a harness:** anything where other software reads its output (fixed schema), and any task it takes on for others. The task closes on proof, never on its message.
-- **Not:** the judge between two answers, or work against the clock with money at stake.
-- **Still open:** 20 hard research questions under the same conditions as Glimmer, and the team runs. Both follow as dated updates.
+- **Not:** the judge between two answers, hard research with a time limit, or work against the clock with money at stake.
 
 ## What this page can't show
 

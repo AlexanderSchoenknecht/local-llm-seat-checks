@@ -23,7 +23,7 @@ Which job would I give this model? I test local LLMs on home graphics cards, on 
 | Average time per task, low effort: work cases, FRAMES | 21 s, 34 s | 62 s, 50 s | not run |
 | Average time per task, high effort: work cases, FRAMES | 63 s, 64 s | 72 s, 60 s | not run |
 | Average time, single assistant question, high effort | 55 s | 34 s | not run |
-| BrowseComp-Plus sample, high effort, two runs | 20 and 19 of 20 | running | not run |
+| BrowseComp-Plus sample, high effort | 20 and 19 of 20 | 15 of 20 (one run) | not run |
 | Judging, harder test, high effort | 45 of 70 | 44 of 70 | **57 of 70** (low effort) |
 | Full report | [Muse Glimmer 1.5 30B](reports/muse-glimmer-1.5-30b.md) | [Qwen4 35B-A3B](reports/qwen4-35b-a3b.md) | [Qwen3.8-Flash-Next](reports/qwen3.8-flash-next.md) |
 

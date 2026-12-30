@@ -19,6 +19,7 @@ Added with the correction of 29 December 2026: two lines `main assistant, speed`
 
 - **Town, first version (nobody dies):** 12 games at low and the same 12 at high effort, one line per game. Deals are counted once per game, also when the model
   plays both residents; the report counts them per resident.
+- **BrowseComp-Plus sample,** added 30 December 2026: 20 questions, one run, numbered as in the Glimmer file.
 - **Output schema, brace repair, debt check, judging with look-ups:** totals only.
 
 `qwen3.8-flash-next.csv`: the scores behind the Qwen3.8-Flash-Next report.
