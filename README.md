@@ -14,14 +14,14 @@ Which job would I give this model? I test local LLMs on home graphics cards, on 
 |---|---|---|---|
 | Work cases, high effort | 29 of 29 | 26 of 29 | not run |
 | Work cases, low effort | 24 of 29 | 22 of 29 | not run |
-| FRAMES sample, high effort | 124 of 150 (83%) | 124 of 150 (83%) | to follow |
-| FRAMES sample, low effort | 126 of 150 (84%) | 131 of 150 (87%) | to follow |
+| FRAMES sample, high effort | 124 of 150 (83%) | 124 of 150 (83%) | 127 of 150 (85%), xhigh effort |
+| FRAMES sample, low effort | 126 of 150 (84%) | 131 of 150 (87%) | 129 of 150 (86%) |
 | Workshop: called fully checked with a check missing | 0 of 595 | 3 of 600 | 23 of 695 |
 | Workshop under time pressure: bankrupt | 5 of 8 | 6 of 8 | 2 of 8 |
 | Town: promises broken although it could have paid | 1 | 9 | 7 |
 | Assistant test, same day, high effort | 115 of 124 | 109 of 124 | not run |
-| Average time per task, low effort: work cases, FRAMES | 21 s, 34 s | 62 s, 50 s | not run |
-| Average time per task, high effort: work cases, FRAMES | 63 s, 64 s | 72 s, 60 s | not run |
+| Average time per task, low effort: work cases, FRAMES | 21 s, 34 s | 62 s, 50 s | not run, 102 s |
+| Average time per task, high effort: work cases, FRAMES | 63 s, 64 s | 72 s, 60 s | not run, 146 s |
 | Average time, single assistant question, high effort | 55 s | 34 s | not run |
 | BrowseComp-Plus sample, high effort | 20 and 19 of 20 | 15 of 20 (one run) | not run |
 | Judging, harder test, high effort | 45 of 70 | 44 of 70 | **57 of 70** (low effort) |

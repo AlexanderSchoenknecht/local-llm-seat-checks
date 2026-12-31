@@ -350,3 +350,303 @@ town,Qwen3.8-Flash-Next,low,"cheating partner, dies at zero health, game 4",out,
 "speed, engine log",Qwen3.8-Flash-Next,mixed,prompt 32000 to 64000 tokens,46.7 tokens/s,,median of 7878 replies of 200 tokens or more; slowest tenth 37.8; fastest tenth 54.0
 "speed, engine log",Qwen3.8-Flash-Next,mixed,prompt 64000 to 128000 tokens,44.0 tokens/s,,median of 4383 replies of 200 tokens or more; slowest tenth 35.8; fastest tenth 51.3
 "speed, engine log",Qwen3.8-Flash-Next,mixed,prompt over 128000 tokens,43.4 tokens/s,,median of 2294 replies of 200 tokens or more; slowest tenth 35.3; fastest tenth 49.8
+FRAMES sample,Qwen3.8-Flash-Next,low,question 451,right,41,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 699,right,580,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 531,right,49,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 406,right,334,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 119,right,90,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 326,right,63,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 793,right,76,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 725,right,30,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 32,right,60,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 566,right,28,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 401,wrong,600,no answer
+FRAMES sample,Qwen3.8-Flash-Next,low,question 435,wrong,22,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 589,right,91,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 575,right,35,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 458,right,47,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 667,wrong,35,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 509,right,103,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 183,right,102,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 262,right,214,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 672,right,65,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 193,right,80,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 411,right,29,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 20,right,106,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 37,right,38,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 755,right,65,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 205,wrong,134,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 520,right,114,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 142,right,90,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 393,right,20,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 460,right,52,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 382,right,29,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 17,right,402,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 201,right,196,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 801,right,77,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 50,right,199,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 359,right,59,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 157,right,48,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 527,wrong,111,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 171,right,34,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 410,right,154,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 375,right,29,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 297,right,48,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 555,right,32,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 167,right,37,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 270,right,27,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 107,right,99,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 94,right,61,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 702,right,32,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 588,right,24,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 823,right,295,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 499,right,48,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 817,right,131,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 230,right,156,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 315,wrong,72,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 307,right,38,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 471,right,37,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 562,right,57,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 822,right,147,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 529,right,35,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 706,right,35,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 624,right,24,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 816,right,46,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 286,right,64,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 583,wrong,82,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 733,wrong,57,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 186,wrong,65,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 342,right,32,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 569,right,43,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 282,right,62,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 701,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 717,right,37,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 5,right,61,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 293,right,27,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 726,right,56,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 477,right,60,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 91,right,83,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 138,right,30,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 213,right,35,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 387,right,49,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 500,right,36,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 44,right,218,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 558,right,63,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 695,right,98,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 632,right,63,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 713,right,29,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 745,right,348,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 3,right,298,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 742,wrong,244,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 720,right,45,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 148,right,98,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 516,right,167,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 718,right,44,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 461,right,44,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 772,right,97,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 579,right,50,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 721,right,76,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 768,wrong,148,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 303,right,123,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 409,right,33,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 308,right,249,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 618,right,43,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 59,right,52,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 547,right,87,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 218,right,54,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 70,right,54,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 598,wrong,64,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 38,right,41,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 655,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 436,right,105,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 580,right,69,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 228,right,55,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 758,right,41,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 800,right,40,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 295,right,56,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 28,right,95,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 688,right,80,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 420,right,98,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 546,right,60,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 760,right,43,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 769,wrong,267,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 123,right,38,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 495,wrong,487,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 96,wrong,340,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 287,right,194,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 377,wrong,395,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 743,right,58,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 361,right,55,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 638,right,88,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 797,right,44,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 161,right,65,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 542,right,128,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 202,wrong,33,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 602,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 621,right,182,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 603,right,78,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 614,right,127,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 647,right,37,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 12,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 136,right,133,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 601,right,103,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 57,right,34,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 636,right,46,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 791,wrong,600,no answer
+FRAMES sample,Qwen3.8-Flash-Next,low,question 45,right,39,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 340,wrong,600,no answer
+FRAMES sample,Qwen3.8-Flash-Next,low,question 548,right,34,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 437,right,30,exact match
+FRAMES sample,Qwen3.8-Flash-Next,low,question 490,right,27,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 625,wrong,75,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,low,question 132,wrong,83,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 451,right,90,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 699,right,864,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 531,right,62,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 406,right,264,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 119,right,58,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 326,right,106,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 793,right,110,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 725,right,32,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 32,right,74,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 566,right,38,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 401,right,300,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 435,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 589,right,79,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 575,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 458,right,144,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 667,right,489,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 509,right,83,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 183,right,69,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 262,right,344,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 672,right,49,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 193,right,224,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 411,right,46,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 20,right,492,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 37,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 755,right,83,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 205,wrong,117,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 520,wrong,102,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 142,right,174,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 393,right,36,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 460,right,62,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 382,right,38,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 17,right,845,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 201,right,196,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 801,right,78,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 50,right,305,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 359,right,67,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 157,right,73,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 527,right,113,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 171,right,69,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 410,wrong,900,no answer
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 375,right,33,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 297,right,47,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 555,right,45,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 167,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 270,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 107,right,130,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 94,right,64,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 702,right,38,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 588,right,35,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 823,right,334,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 499,right,44,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 817,right,120,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 230,right,201,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 315,wrong,71,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 307,right,31,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 471,right,34,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 562,right,77,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 822,wrong,900,no answer
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 529,right,36,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 706,right,33,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 624,right,33,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 816,right,52,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 286,right,72,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 583,right,67,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 733,wrong,85,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 186,wrong,318,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 342,right,41,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 569,right,50,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 282,right,77,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 701,right,51,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 717,right,35,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 5,right,98,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 293,right,37,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 726,right,40,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 477,right,58,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 91,right,91,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 138,right,37,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 213,right,24,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 387,right,54,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 500,right,50,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 44,right,183,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 558,right,61,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 695,right,102,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 632,right,66,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 713,right,52,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 745,wrong,187,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 3,right,256,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 742,wrong,463,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 720,wrong,116,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 148,right,66,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 516,right,299,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 718,wrong,70,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 461,right,58,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 772,right,340,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 579,right,46,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 721,right,65,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 768,wrong,512,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 303,right,170,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 409,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 308,right,244,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 618,right,107,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 59,right,65,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 547,right,58,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 218,right,65,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 70,right,67,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 598,wrong,62,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 38,right,45,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 655,right,142,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 436,right,81,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 580,right,67,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 228,right,55,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 758,right,108,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 800,right,42,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 295,right,54,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 28,right,77,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 688,right,89,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 420,right,53,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 546,right,98,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 760,right,45,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 769,wrong,78,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 123,right,64,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 495,wrong,652,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 96,wrong,397,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 287,right,208,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 377,wrong,388,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 743,right,125,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 361,right,63,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 638,right,213,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 797,right,137,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 161,right,159,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 542,right,275,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 202,wrong,46,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 602,right,66,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 621,wrong,161,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 603,right,117,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 614,right,120,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 647,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 12,right,46,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 136,right,149,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 601,right,107,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 57,right,44,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 636,right,101,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 791,wrong,900,no answer
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 45,right,61,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 340,wrong,900,no answer
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 548,right,52,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 437,right,42,exact match
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 490,right,40,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 625,wrong,77,graded by reading
+FRAMES sample,Qwen3.8-Flash-Next,xhigh,question 132,wrong,108,graded by reading

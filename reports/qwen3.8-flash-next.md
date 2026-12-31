@@ -1,6 +1,6 @@
 # Qwen3.8-Flash-Next seat check: a 125B local LLM on one RTX 5060 Ti 16 GB with Strata
 
-*29 December 2026. Compared with [Qwen4 35B-A3B](qwen4-35b-a3b.md) and [Muse Glimmer 1.5 30B](muse-glimmer-1.5-30b.md).*
+*29 December 2026. Compared with [Qwen4 35B-A3B](qwen4-35b-a3b.md) and [Muse Glimmer 1.5 30B](muse-glimmer-1.5-30b.md). Updated 31 December 2026: [150 FRAMES questions](#update-31-december-2026-frames-benchmark-150-questions).*
 
 Qwen3.8-Flash-Next has 125 billion parameters. It runs on my desktop PC with one RTX 5060 Ti 16 GB and 64 GB of RAM, and writes about 47 tokens per second. The engine that makes this possible is [Strata](https://github.com/Niko1221/Strata), free and open source.
 
@@ -107,7 +107,7 @@ December runs, one model working alone. Flash-Next at medium effort, Qwen4 at hi
 - **Best at settling a dispute, not proven best at solving.** It leads on two tests, trails on two and ties one. No gap here is large enough to be sure.
 - In the easier BrowseComp-Plus version each question searches its own small set of pages. All 4 of Qwen4's misses were questions without an answer after 15 minutes.
 - In the first FRAMES run, 6 of Flash-Next's questions timed out because another job was using the card. I ran those 6 again.
-- **These numbers don't compare with the 150-question FRAMES sample or the 29 work cases** in the other two reports. Flash-Next has not run those under the same conditions. The FRAMES run follows as a dated update.
+- **These numbers don't compare with the 150-question FRAMES sample or the 29 work cases** in the other two reports. Flash-Next has not run the work cases. Its run on the 150 FRAMES questions is in the [update of 31 December](#update-31-december-2026-frames-benchmark-150-questions).
 
 ## As the main assistant
 
@@ -168,7 +168,7 @@ For my team that means: Qwen4 leads and answers quickly, Glimmer does careful re
 
 ## What this page can't show
 
-- Workshop, town and judging ran at low effort, the tasks and the December assistant test at medium. There is no run at xhigh effort here.
+- Workshop, town and judging ran at low effort, the tasks and the December assistant test at medium. Only the [FRAMES update](#update-31-december-2026-frames-benchmark-150-questions) has a run at xhigh effort.
 - The December tests used an earlier state of my tools than the Qwen4 and Glimmer reports.
 - Most numbers come from one run, so small gaps mean nothing.
 - Answers without an exact match were graded by Claude.
@@ -176,3 +176,33 @@ For my team that means: Qwen4 leads and answers quickly, Glimmer does careful re
 - About 3 bits per weight, my settings. The full model may do better.
 
 The scores are in the [results file](../data/qwen3.8-flash-next.csv).
+
+## Update, 31 December 2026: FRAMES benchmark, 150 questions
+
+Flash-Next has now run the same fixed sample of 150 [FRAMES](https://huggingface.co/datasets/google/frames-benchmark) questions as the other two models: the same offline Wikipedia, tools and limit of 14 rounds, one run per effort level.
+
+| | Exact match | All right answers | Average time | Median time |
+|---|---|---|---|---|
+| **Flash-Next, low** | 74 of 150 | **129 of 150 (86%)** | 102 s | 60 s |
+| **Flash-Next, xhigh** | 72 of 150 | **127 of 150 (85%)** | 146 s | 72 s |
+| Qwen4 35B-A3B, low | 67 of 150 | 131 of 150 (87%) | 50 s | 33 s |
+| Qwen4 35B-A3B, high | 67 of 150 | 124 of 150 (83%) | 60 s | 33 s |
+| Muse Glimmer 1.5 30B, low | 68 of 150 | 126 of 150 (84%) | 34 s | 26 s |
+| Muse Glimmer 1.5 30B, high | 71 of 150 | 124 of 150 (83%) | 64 s | 46 s |
+
+**No measurable difference in accuracy.** On the same questions, Flash-Next at low effort is 3.3 points ahead of both Qwen4 and Glimmer at high effort. The 95% intervals run from about -1 to 8 or 9 points, so the gap can be chance.
+
+**More thinking did not help here either.** From low to xhigh, Flash-Next gained 5 questions and lost 7. The xhigh run took 6.1 hours, the low run 4.3.
+
+**It is the slowest of the three on this test,** at 2 to 3 times the average time of the others: 102 s against 34 and 50 s at low effort, 146 s against 60 and 64 s at the highest effort tested.
+
+**Unanswered questions:** 4 timeouts at xhigh and 3 at low effort. At low effort, 2 more replies ended in a tool call written as plain text instead of an answer; at xhigh, 1 did. All count as wrong.
+
+**Limits of this comparison:**
+
+- The time limits differ: 900 s per question at xhigh, 600 s at low.
+- Answers that did not match word for word were read and graded by Claude. For Flash-Next the model's name was not hidden, for the other two it was.
+- One question at xhigh was run again after the engine crashed. The second attempt timed out.
+- It is a sample with my own tools, not an official FRAMES score.
+
+**For the team seat:** FRAMES gives no reason to use Flash-Next for look-ups. The other two answer as well in less time. Its measured strength is still choosing between two answers.

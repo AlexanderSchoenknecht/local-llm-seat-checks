@@ -27,4 +27,6 @@ Added with the correction of 29 December 2026: two lines `main assistant, speed`
 - **Judging, workshop, town:** one line per decision or game. "With reminder (never triggered)" are the 8 extra shops.
 - **December tests:** Flash-Next and Qwen4 working alone, one line per question. My own tasks and the BrowseComp-Plus questions are numbered only. FRAMES and
   everyday tasks have one line per run, from the [team tests](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams/tree/main/data).
+- **FRAMES sample,** added 31 December 2026: 150 questions at low and at xhigh effort, one line per question, with its row number in the public dataset. Answers
+  that did not match word for word were graded by Claude.
 - **Speed, engine log:** medians from 31,196 calls served by Strata between 28 October and 29 December 2026.
